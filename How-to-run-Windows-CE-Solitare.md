@@ -19,4 +19,4 @@ If ``coredll`` is outdated, you can replace it with a new version.
 4. Run ``solitare.exe`` as usual application (you can use debugger)
    - At the moment solitare fails with message below:
 
-     ![image](https://user-images.githubusercontent.com/25367511/60118271-a880c780-9784-11e9-9a2d-a02c871f6a8c.png)
+   ![image](https://user-images.githubusercontent.com/25367511/60118881-e5998980-9785-11e9-8ced-db180b093e71.png)
