@@ -7,3 +7,7 @@
 
 #### Running Applications
  - [Solitare CE](https://github.com/feel-the-dz3n/wcecl/wiki/How-to-run-Windows-CE-Solitare)
+
+#### Code
+ - [Contributing](https://github.com/feel-the-dz3n/wcecl/wiki/Contributing)
+ - [Stub, Unimplemented](https://github.com/feel-the-dz3n/wcecl/wiki/Stub,-Unimplemented)
