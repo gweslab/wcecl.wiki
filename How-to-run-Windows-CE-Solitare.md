@@ -1,4 +1,3 @@
-# Introduction
 WCECL supports Windows CE's Solitare executable imports and code executes just **almost** fine. At the moment it fails for unknown reason, but with debugger you can see that a lot of functions are working.
 
 # Compiled executables
