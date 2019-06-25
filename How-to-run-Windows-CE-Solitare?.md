@@ -1,0 +1,22 @@
+# Introduction
+WCECL supports Windows CE's Solitare executable imports and code executes just **almost** fine. At the moment it fails for unknown reason, but with debugger you can see that a lot of functions are working.
+
+# Compiled executables
+You can download compiled executables [here]() (mega.nz).
+Archive contains 
+ - compiled x86 versions of
+   - solitare.exe (from Windows CE 6.0)
+   - pegcards.dll (from Windows CE 6.0)
+   - coredll.dll (WCECL) (may be outdated)
+ - pdb files related to executables
+
+If ``coredll`` is outdated, you can replace it with a new version.
+
+# Detailed
+1. Copy x86 versions of ``solitare.exe`` & ``pegcards.dll`` to the destination folder.
+2. Change subsystem of these PEs to Win32 GUI ([how?]())
+3. Put the latest compiled WCECL libraries (``coredll.dll``) in the destination folder.
+4. Run ``solitare.exe`` as usual application (you can use debugger)
+   - At the moment solitare fails with message below:
+
+     ![image](https://user-images.githubusercontent.com/25367511/60118271-a880c780-9784-11e9-9a2d-a02c871f6a8c.png)
