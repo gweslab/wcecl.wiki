@@ -2,7 +2,7 @@
 [Home Page](https://github.com/feel-the-dz3n/wcecl/wiki)
 
 #### Common Topics
- - [How it's working](https://github.com/feel-the-dz3n/wcecl/wiki/How-it's-working)
+ - [How it works](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
  - [Converting executables](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables)
 
 #### Running Applications
