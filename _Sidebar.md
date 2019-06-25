@@ -1,5 +1,5 @@
 ### Contents
-[Home Page](https://github.com/feel-the-dz3n/wcecl/wiki/Windows-CE-Compatibility-Layer-Wiki)
+[Home Page](https://github.com/feel-the-dz3n/wcecl/wiki)
 
 #### Common Topics
  - [How it's working](https://github.com/feel-the-dz3n/wcecl/wiki/How-it's-working)
