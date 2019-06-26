@@ -1,6 +1,19 @@
 In order to run Windows CE executables in Win32 environment ([detailed here](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)) you have to convert executable and related libraries by changing subsystem number to ``Win32 GUI``
 
-# Tools may help you
+### The list of tools to change subsystem
+
+## SubsystemTool
+ - Part of Windows CE Compatibility Layer (our own tool)
+ - Works on Windows XP
+ - Written in C++, compiles with Visual Studio 2017
+ - Based on *setsubsys* code
+ - Supports directories and different subsystems
+ - [Source code](https://github.com/feel-the-dz3n/wcecl/tree/master/SubsystemTool), [Binaries](https://github.com/feel-the-dz3n/wcecl/releases)
+ - Usage:
+   - SubsystemTool [path] [subsystem number/name (optional)]
+   - path can be directory or single file
+   - subsystem can be ``wince``, ``win32gui``, ``win32cui`` or any number
+   - shows output with previous value and new
 
 ## setsubsys
  - Compiles with PBCC 6, uses Win32 API
