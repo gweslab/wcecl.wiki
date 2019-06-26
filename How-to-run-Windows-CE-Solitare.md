@@ -21,4 +21,4 @@ If ``coredll`` is outdated, you can replace it with a new version.
    ![image](https://user-images.githubusercontent.com/25367511/60118881-e5998980-9785-11e9-8ced-db180b093e71.png)
 
 # Problem Details
-Fails at the first call to ``InvalidateRect``. After [``bd0ee10``](https://github.com/feel-the-dz3n/wcecl/commit/bd0ee10a5e2013f51ede2d0d627b90e3aee5a842) fails after the first call to LoadCursorW.
+Fails at the first call to ``InvalidateRect``. After [``bd0ee10``](https://github.com/feel-the-dz3n/wcecl/commit/bd0ee10a5e2013f51ede2d0d627b90e3aee5a842) fails after the first call to ``LoadCursorW``.
