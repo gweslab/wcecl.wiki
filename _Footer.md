@@ -1,1 +1,1 @@
-[Wiki Home](https://github.com/feel-the-dz3n/wcecl/wiki) | [Code](https://github.com/feel-the-dz3n/wcecl)
+[Wiki Home](https://github.com/feel-the-dz3n/wcecl/wiki) | [WCECL Code](https://github.com/feel-the-dz3n/wcecl)
