@@ -2,7 +2,9 @@
 [Home Page](https://github.com/feel-the-dz3n/wcecl/wiki)
 
 #### Common Topics
- - [**How it works**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
+ - **How it works**
+   - [**Short information**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works-(short))
+   - [**Advanced technical information**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
  - [**Converting executables**](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables)
 
 #### Applications
