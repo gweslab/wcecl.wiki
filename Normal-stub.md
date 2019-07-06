@@ -22,4 +22,5 @@ GetObjectW=GetObjectW_WCECL @918
 # Converting direct stub to normal
 
 If a direct stub is already defined in exports and you need to convert it to normal, you need do the same steps as above, but don't forget to change definition in [wcecl/coredll/exports.def](https://github.com/feel-the-dz3n/wcecl/blob/master/COREDLL/Exports.def):
+
 ``GetObjectW @918`` -> ``GetObjectW=GetObjectW_WCECL @918``
