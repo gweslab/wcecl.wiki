@@ -20,4 +20,4 @@
    - [**Debug & breakpoints in Visual Studio**](https://github.com/feel-the-dz3n/wcecl/wiki/Debug-&-breakpoints-with-Visual-Studio-2017)
 
 #### Stuff
- - [**Original COREDLL exports from Windows CE 6.0**](https://github.com/feel-the-dz3n/wcecl/wiki/ce6exports)
+ - [**Original COREDLL exports from Windows CE 6.0**](https://github.com/feel-the-dz3n/wcecl/wiki/COREDLL-CE-6.0-Exports)
