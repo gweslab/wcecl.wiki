@@ -1,0 +1,1 @@
+You can use any debugger with applications! For example, IDA or OllyDbg. [Also you can try to debug COREDLL as usual program in Visual Studio](https://github.com/feel-the-dz3n/wcecl/wiki/Debug-&-breakpoints-with-Visual-Studio-2017).
