@@ -1,11 +1,11 @@
 # Meaning
 A simple stub creates a function that has no arguments and returns FALSE. See definitions and examples below.
 
-## Unimplemented(LPCWSTR Text) // function
-#### Used to handle unimplemented functions. Currently returns FALSE and displays Text in message box.
-
-## Stub(Function) // macros
+# Stub(Function) // macros
 #### Used to declare stubs.
+
+# Unimplemented(LPCWSTR Text) // function used by Stub(Function)
+#### Used to handle unimplemented functions. Currently returns FALSE and displays Text in message box.
 
 Definition:
 ```cpp
