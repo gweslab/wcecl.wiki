@@ -2,7 +2,7 @@ In order to run Windows CE executables in Win32 environment ([detailed here](htt
 
 ### The list of tools to change subsystem
 
-## SubsystemTool
+## SubsystemTool (recommended)
  - Part of Windows CE Compatibility Layer (our own tool)
  - Works on Windows XP
  - Written in C++, compiles with Visual Studio 2017
