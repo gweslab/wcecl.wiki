@@ -12,6 +12,7 @@
 
 #### Code
  - [**Contributing**](https://github.com/feel-the-dz3n/wcecl/wiki/Contributing)
- - [**Stub, Unimplemented**](https://github.com/feel-the-dz3n/wcecl/wiki/Stub,-Unimplemented)
+ - [**Stubs in code**]
+   - [**Stub, Unimplemented** macros](https://github.com/feel-the-dz3n/wcecl/wiki/Stub,-Unimplemented-macros)
  - [**Debug**](https://github.com/feel-the-dz3n/wcecl/wiki/Debug)
    - [**Debug & breakpoints in Visual Studio**](https://github.com/feel-the-dz3n/wcecl/wiki/Debug-&-breakpoints-with-Visual-Studio-2017)
