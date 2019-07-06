@@ -3,7 +3,9 @@ Normal stub is a full copy of Windows CE function in COREDLL code which is easy 
 
 # Example
 For example, we need to create ``GetObjectW`` function.
+
 1. We need to see a definition in Windows CE. [I will use Microsoft website for this](https://docs.microsoft.com/en-us/previous-versions/windows/embedded/ee506071(v%3dwinembedded.60)).
+
 2. Create a copy in [wcecl/coredll/coredll.cpp](https://github.com/feel-the-dz3n/wcecl/blob/master/COREDLL/COREDLL.cpp), add _WCECL to the name and save output from Win32 analogue.
 ```cpp
 int GetObjectW_WCECL(HGDIOBJ hgdiobj, int cbBuffer, LPVOID lpvObject)
@@ -14,6 +16,7 @@ int GetObjectW_WCECL(HGDIOBJ hgdiobj, int cbBuffer, LPVOID lpvObject)
 }
 ```
 We need to add _WCECL in order to not confuse with already defined function and put output in ``auto result`` so we can [debug it using Visual Studio tools](https://github.com/feel-the-dz3n/wcecl/wiki/Debug-&-breakpoints-with-Visual-Studio-2017).
+
 3. Define function in [wcecl/coredll/exports.def](https://github.com/feel-the-dz3n/wcecl/blob/master/COREDLL/Exports.def) with correct [ordinal from the original Windows CE 6.0 coredll](wce_exports_page):
 ```
 GetObjectW=GetObjectW_WCECL @918
