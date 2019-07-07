@@ -11,7 +11,7 @@
  - [**Solitare CE**](https://github.com/feel-the-dz3n/wcecl/wiki/How-to-run-Windows-CE-Solitare)
 
 #### Code
- - [**Contributing**](https://github.com/feel-the-dz3n/wcecl/wiki/Contributing)
+ - [**Contributing**](https://github.com/feel-the-dz3n/wcecl/blob/master/CONTRIBUTING.md)
  - **Stubs in code**
    - [**Simple stub**](https://github.com/feel-the-dz3n/wcecl/wiki/Simple-stub)
    - [**Direct stub**](https://github.com/feel-the-dz3n/wcecl/wiki/Direct-stub)
