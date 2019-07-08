@@ -1,3 +1,3 @@
-Since all Windows CE programs are almost the same as Windows, we only need to convert executable using one of [these tools](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables) and put our COREDLL.DLL near program that we want to run. You can download COREDLL.DLL [here](https://github.com/feel-the-dz3n/wcecl/releases).
+Since all Windows CE programs are almost the same as Windows, we only need to convert executable using one of [these tools](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables) and put our COREDLL.DLL near program that we want to run. You can download COREDLL.DLL [here](https://github.com/feel-the-dz3n/wcecl/wiki/Latest-compiled-executables).
 
 #### [You can read more technical details here.](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
