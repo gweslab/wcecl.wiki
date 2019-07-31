@@ -6,8 +6,8 @@ Archive contains
  - compiled x86 versions of
    - solitare.exe (from Windows CE 6.0)
    - pegcards.dll (from Windows CE 6.0)
-   - coredll.dll (WCECL) (may be outdated)
- - pdb files related to executables
+   - coredll.dll (WCECL) (**outdated**)
+ - pdb files related to executables (**outdated**)
 
 If ``coredll`` is outdated, you can replace it with a new version.
 
@@ -16,8 +16,6 @@ If ``coredll`` is outdated, you can replace it with a new version.
 2. Change subsystem of these PEs to Win32 GUI ([how?](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables))
 3. Put the latest compiled WCECL libraries (``coredll.dll``) in the destination folder.
 4. Run ``solitare.exe`` as usual application (you can use debugger)
-   - At the moment solitare fails with message below:
-
-   ![image](https://user-images.githubusercontent.com/25367511/60118881-e5998980-9785-11e9-8ced-db180b093e71.png)
+![image](https://user-images.githubusercontent.com/25367511/62229308-12b20b00-b3c8-11e9-8963-bf59edb04300.png)
 
 # [Problem Discussion](https://github.com/feel-the-dz3n/wcecl/issues/6)
