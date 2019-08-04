@@ -12,6 +12,7 @@
 #### [![Build status](https://ci.appveyor.com/api/projects/status/93fytq537hcb2nw9?svg=true)](https://ci.appveyor.com/project/feel-the-dz3n/wcecl)
 
 #### Applications
+ - [**Application Compatibility Database**](https://github.com/feel-the-dz3n/wcecl/wiki/Application-Compatibiltiy-Database)
  - [**Solitare CE**](https://github.com/feel-the-dz3n/wcecl/wiki/How-to-run-Windows-CE-Solitare)
 
 #### Code
