@@ -25,7 +25,7 @@
    - [**Header2Function converter**](https://github.com/feel-the-dz3n/wcecl/wiki/%5BDevTools%5D-Header-to-Function-converter)
  - [**Debug**](https://github.com/feel-the-dz3n/wcecl/wiki/Debug)
    - [**Debug & breakpoints in Visual Studio**](https://github.com/feel-the-dz3n/wcecl/wiki/Debug-&-breakpoints-with-Visual-Studio-2017)
-   - [**Handling Win32 errors**]()
+   - [**Handling Win32 errors**](https://github.com/feel-the-dz3n/wcecl/wiki/My-wiki---my-errors)
 
 #### Stuff
  - [**Original COREDLL exports from Windows CE 6.0**](https://github.com/feel-the-dz3n/wcecl/wiki/COREDLL-CE-6.0-Exports)
