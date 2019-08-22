@@ -16,6 +16,9 @@ If ``coredll`` is outdated, you can replace it with a new version.
 2. Change subsystem of these PEs to Win32 GUI ([how?](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables))
 3. Put the latest compiled WCECL libraries (``coredll.dll``) in the destination folder.
 4. Run ``solitare.exe`` as usual application (you can use debugger)
-![image](https://user-images.githubusercontent.com/25367511/62229308-12b20b00-b3c8-11e9-8963-bf59edb04300.png)
+   
+   **There's a problem that causes program's main window not to be shown, so you may force show it using software like Process Hacker or Winspy**
+
+   ![image](https://user-images.githubusercontent.com/25367511/62229308-12b20b00-b3c8-11e9-8963-bf59edb04300.png)
 
 # [Problem Discussion](https://github.com/feel-the-dz3n/wcecl/issues/6)
