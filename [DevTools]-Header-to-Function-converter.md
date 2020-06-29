@@ -56,6 +56,7 @@ HWND WINAPI CreateWindowExW_WCECL(
 		hInstance,
 		lpParam);
 	return result;
-}```
+}
+```
 
  - Use your brand new code in WCECL.
