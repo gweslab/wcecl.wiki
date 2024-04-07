@@ -7,9 +7,6 @@
    - [**Advanced technical information**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
  - [**Converting executables**](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables)
  - [**ARM & Android support**](https://github.com/feel-the-dz3n/wcecl/wiki/ARM-&-Android-support)
- - [**Latest compiled executables**](https://github.com/feel-the-dz3n/wcecl/wiki/Latest-compiled-executables)
-
-#### [![Build status](https://ci.appveyor.com/api/projects/status/93fytq537hcb2nw9?svg=true)](https://ci.appveyor.com/project/feel-the-dz3n/wcecl)
 
 #### Applications
  - [**Application Compatibility Database**](https://github.com/feel-the-dz3n/wcecl/wiki/Application-Compatibiltiy-Database)
