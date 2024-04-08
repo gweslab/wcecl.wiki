@@ -1,24 +1,20 @@
-WCECL supports Windows CE's Solitare executable imports and code executes just **almost** fine. At the moment it fails for unknown reason, but with debugger you can see that a lot of functions are working.
+WCECL supports Windows CE's Solitare executable imports and code executes just **almost** fine. 
 
 # Compiled executables
-You can **download** compiled executables [here](https://mega.nz/#F!jhUglCbR!1JezEQ1nXvWC-qj_cAJyGA) (mega.nz).
+You can **download** compiled executables here: [CE 6 Games.zip](https://github.com/dz333n/wcecl/files/14910224/CE.6.Games.zip).
 Archive contains 
  - compiled x86 versions of
    - solitare.exe (from Windows CE 6.0)
    - pegcards.dll (from Windows CE 6.0)
-   - coredll.dll (WCECL) (**outdated**)
- - pdb files related to executables (**outdated**)
-
-If ``coredll`` is outdated, you can replace it with a new version.
+   - freecell.exe (from Windows CE 6.0)
+ - pdb files for the executables
 
 # Detailed
 1. Copy x86 versions of ``solitare.exe`` & ``pegcards.dll`` to the destination folder.
 2. Change subsystem of these PEs to Win32 GUI ([how?](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables))
 3. Put the latest compiled WCECL libraries (``coredll.dll``) in the destination folder.
-4. Run ``solitare.exe`` as usual application (you can use debugger)
+4. Run ``solitare.exe`` as a usual application (you can use a debugger if needed)
    
-   **There's a problem that causes program's main window not to be shown, so you may force show it using software like Process Hacker or Winspy**
-
-   ![image](https://user-images.githubusercontent.com/25367511/62229308-12b20b00-b3c8-11e9-8963-bf59edb04300.png)
+![image](https://user-images.githubusercontent.com/25367511/62229308-12b20b00-b3c8-11e9-8963-bf59edb04300.png)
 
 # [Problem Discussion](https://github.com/feel-the-dz3n/wcecl/issues/6)
