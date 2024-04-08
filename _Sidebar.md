@@ -6,7 +6,6 @@
    - [**Short information**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works-(short))
    - [**Advanced technical information**](https://github.com/feel-the-dz3n/wcecl/wiki/How-it-works)
  - [**Converting executables**](https://github.com/feel-the-dz3n/wcecl/wiki/Converting-Executables)
- - [**ARM & Android support**](https://github.com/feel-the-dz3n/wcecl/wiki/ARM-&-Android-support)
 
 #### Applications
  - [**Application Compatibility Database**](https://github.com/feel-the-dz3n/wcecl/wiki/Application-Compatibiltiy-Database)
